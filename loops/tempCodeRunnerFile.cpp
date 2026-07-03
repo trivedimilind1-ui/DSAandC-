@@ -1,9 +1,9 @@
-#include<iostream>
+#include <iostream>
 using namespace std;
 int main(){
-    for(int i=2;i<=100;i+=2){    //int i=1 initialisation, i<=n condition ,i++ post increment
-        
-        cout<<i<<"\n";
+    for(int i=65;i>=90;i++){
+        char a=i;
+        cout<<a<<"="<<i;
     }
     return 0;
 }
