@@ -1,5 +1,5 @@
 #include<iostream>
-using namespace std;
+using namespace std;                             /* for triangle i<=n,j<=i*/
 int main(){
     int n;
     cout<<"enter n: ";

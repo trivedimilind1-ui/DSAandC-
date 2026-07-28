@@ -1,4 +1,4 @@
-#include<iostream>
+#include<iostream>                    /* for printing sqaure i<=n,j<=n*/
 using namespace std;
 int main(){
     for(int i=0;i<4;i++){
