@@ -8,6 +8,7 @@ void starTri(int n){
         cout<<endl;
     }
 }
+
 int main(){
     int a;
     cout<<"Enter a: ";
