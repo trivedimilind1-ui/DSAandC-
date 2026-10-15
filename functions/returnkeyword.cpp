@@ -8,5 +8,5 @@ void fun(int n){
 
 }
 int main(){
-    fun(27);
+    fun(25);
 }
