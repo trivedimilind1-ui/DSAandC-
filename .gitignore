@@ -1,0 +1,10 @@
+# Compiled binaries and build artifacts
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+*.out
+
+# Editor settings
+.vscode/
